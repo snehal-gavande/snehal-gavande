@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Snehal 👋
 
-<!--
-**snehal-gavande/snehal-gavande** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst based in Maharashtra, India. I build Python tools that automate repetitive Excel work and clean messy data.
 
-Here are some ideas to get you started:
+## What I do
+- Data cleaning and Excel automation with Python
+- Automated, formatted Excel reports
+- Processing and merging CSV and Excel files
+- Currently learning SQL, statistics and data visualization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python · pandas · openpyxl · Excel
+
+## Projects
+- [Automated Sales Report Generator](https://github.com/snehal-gavande/automated-sales-report-generator): reads sales data from Excel and creates a formatted multi-sheet summary report
+- More projects coming soon (data cleaning, payroll processing, inventory automation)
+
+## Work with me
+Open to freelance and remote opportunities.
+- Fiverr: [My Python Data Cleaning & Excel Automation gig](https://www.fiverr.com/s/jyjrdPm)
+- LinkedIn: [Snehal Gavande](https://www.linkedin.com/in/snehal-gavande-b3912143b)
