@@ -13,7 +13,7 @@ Python · pandas · openpyxl · Excel
 
 ## Projects
 - [Automated Sales Report Generator](https://github.com/snehal-gavande/automated-sales-report-generator): reads sales data from Excel and creates a formatted multi-sheet summary report
-- - [Automated Business Report Generator](https://github.com/snehal-gavande/automated-business-report-generator): cleans raw business data and generates a 12-sheet formatted Excel analysis report
+- [Automated Business Report Generator](https://github.com/snehal-gavande/automated-business-report-generator): cleans raw business data and generates a 12-sheet formatted Excel analysis report
 ## Work with me
 Open to freelance and remote opportunities.
 - Fiverr: [My Python Data Cleaning & Excel Automation gig](https://www.fiverr.com/s/jyjrdPm)
